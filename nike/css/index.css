@@ -1,0 +1,11 @@
+/* base */
+@import url(./base/normalize.css);
+@import url(./base/fonts.css);
+@import url(./base/vars.css);
+@import url(./base/globals.css);
+
+/* blocks */
+
+@import "./base/blocks/header.css";
+@import "./base/blocks/menu.css";
+@import "./base/blocks/burger.css";
