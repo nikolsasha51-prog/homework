@@ -1,0 +1,6 @@
+.header__logo {
+  font-family: var(--third-family);
+  font-weight: 700;
+  font-size: 32px;
+  color: #000;
+}

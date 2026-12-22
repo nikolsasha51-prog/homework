@@ -1,0 +1,17 @@
+:root {
+  /* fonts */
+  --font-family: "Satoshi", sans-serif;
+  --second-family: " IntegralCF-Heavy", sans-serif;
+  --third-family: "IntegralCF", sans-serif;
+  --font3: "IntegralCF-", sans-serif;
+
+  /* colors */
+
+  --main-color:#000;
+
+
+/* sizes */
+
+  --container-width: 1440px;
+  --container-padding:100px;
+}

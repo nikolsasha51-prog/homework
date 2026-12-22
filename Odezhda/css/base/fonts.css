@@ -1,0 +1,65 @@
+@font-face {
+  font-family: Satoshi;
+  src:
+    local(Satoshi Regular),
+    local(Satoshi-Regular),
+    url(/fonts/Satoshi-Regular.woff2) format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Satoshi;
+  src:
+    local(Satoshi Medium),
+    local(Satoshi-Medium),
+    url(/fonts/Satoshi-Medium.woff2) format("woff2");
+  font-weight: 500;
+  font-style: medium;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Satoshi;
+  src:
+    local(Satoshi Bold),
+    local(Satoshi-Bold),
+    url(/fonts/Satoshi-Bold.woff2) format("woff2");
+  font-weight: 700;
+  font-style: bold;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: IntegralCF;
+  src:
+    local(IntegralCF Regular),
+    local(IntegralCF-Regular),
+    url(/fonts/integralcf-regular.woff2) format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: IntegralCF;
+  src:
+    local(IntegralCF Bold),
+    local(IntegralCF-Bold),
+    url(/fonts/integralcf-bold.woff2) format("woff2");
+  font-weight: 700;
+  font-style: bold;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: IntegralCF;
+  src:
+    local(IntegralCF Heavy),
+    local(IntegralCF-Heavy),
+    url(/fonts/integralcf-heavy.woff2) format("woff2");
+  font-weight: 900;
+  font-style: heavy;
+  font-display: swap;
+}
