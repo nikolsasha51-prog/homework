@@ -2,7 +2,6 @@
   font-family: var(--font-family);
   font-weight: bold;
   color: var(--main-color);
-  
 }
 
 .page__body {
@@ -12,4 +11,11 @@
 .container {
   width: min(var(--container-width), 100% - var(--container-padding) * 2);
   margin-inline: auto;
+}
+
+.logo {
+  font-family: var(--third-family);
+  font-weight: 700;
+  font-size: 32px;
+  color: #000;
 }

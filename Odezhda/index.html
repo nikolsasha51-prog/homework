@@ -12,9 +12,81 @@
     <title>Shop.co</title>
   </head>
   <body class="page__body">
+    <div class="announcement">
+      <p class="announcement__text">
+        Зарегистрируйтесь и получите скидку 20% на первую покупку.
+        <a href="#">Зарегистрироваться сейчас</a>
+      </p>
+
+      <button class="announcement__close" aria-label="Закрыть">
+        <svg width="20" height="20">
+          <use
+            class="announcement__close-icon"
+            href="./icons/sprite.svg#close"
+          ></use>
+        </svg>
+      </button>
+    </div>
+
     <header class="header">
       <div class="container header__container">
-        <a href="#" class="logo header__logo">SHOP.CO</a>
+        <a href="#" class="logo header__logo" lang="en">SHOP.CO</a>
+        <nav class="menu header__menu">
+          <ul class="menu__list">
+            <li class="menu__item">
+              <a class="menu__link" href="#Shop" aria-label="Магазин"
+                >Магазин</a
+              >
+            </li>
+
+            <li class="menu__item">
+              <a class="menu__link" href="#Sales" aria-label="Скидки">Скидки</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#New" aria-label="Новые поступления"
+                >Новые поступления</a
+              >
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#Brands" aria-label="Бренды"
+                >Бренды</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <form class="header__search" action="/search">
+          <svg width="20" height="20">
+            <use
+              class="header__search-icon"
+              href="./icons/sprite.svg#search"
+            ></use>
+          </svg>
+          <input
+            class="header__search-input"
+            type="search"
+            placeholder="Искать товары..."
+          />
+        </form>
+        <div class="header__controls">
+          <div class="header__actions">
+            <button class="header__actions-button">
+              <svg width="24" height="24">
+                <use
+                  class="header__actions-icon"
+                  href="./icons/sprite.svg#cart"
+                ></use>
+              </svg></button
+            ><button class="header__actions-button">
+              <svg width="24" height="24">
+                <use
+                  class="header__actions-icon"
+                  href="./icons/sprite.svg#profile"
+                ></use>
+              </svg>
+            </button>
+          </div>
+        </div>
       </div>
     </header>
   </body>
